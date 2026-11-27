@@ -1,0 +1,1051 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"invi",
+				"invitado"
+			],
+			[
+				"ret",
+				"return"
+			],
+			[
+				"in",
+				"invited"
+			],
+			[
+				"inner",
+				"innerHTML"
+			],
+			[
+				"pare",
+				"parents"
+			],
+			[
+				"bac",
+				"background-color"
+			],
+			[
+				"wid",
+				"width"
+			],
+			[
+				"re",
+				"readonly"
+			],
+			[
+				"back",
+				"background-size"
+			],
+			[
+				"t",
+				"table"
+			],
+			[
+				"marg",
+				"margin-top"
+			],
+			[
+				"font",
+				"font-family"
+			],
+			[
+				"e",
+				"explode"
+			],
+			[
+				"pri",
+				"print_r"
+			],
+			[
+				"di",
+				"disabled"
+			],
+			[
+				"fun",
+				"function"
+			],
+			[
+				"off",
+				"offsetTop"
+			],
+			[
+				"f",
+				"find"
+			],
+			[
+				"le",
+				"length"
+			],
+			[
+				"rem",
+				"remove"
+			],
+			[
+				"ad",
+				"addClass"
+			],
+			[
+				"pb",
+				"pb-20"
+			],
+			[
+				"tog",
+				"toggleClass"
+			],
+			[
+				"ima",
+				"image_path"
+			],
+			[
+				"ca",
+				"category"
+			],
+			[
+				"scroo",
+				"scrollTop"
+			],
+			[
+				"S",
+				"Session"
+			],
+			[
+				"wi",
+				"window"
+			],
+			[
+				"thum",
+				"thumbnail"
+			],
+			[
+				"strto",
+				"strtolower()"
+			],
+			[
+				"for",
+				"foreach"
+			],
+			[
+				"prin",
+				"print_r()"
+			],
+			[
+				"nav-",
+				"nav-link"
+			],
+			[
+				"new",
+				"height_new"
+			],
+			[
+				"margin-",
+				"margin-left"
+			],
+			[
+				"im",
+				"image"
+			],
+			[
+				"categ",
+				"category"
+			],
+			[
+				"backgroun",
+				"background-color"
+			],
+			[
+				"image_",
+				"image_parent"
+			],
+			[
+				"respo",
+				"response"
+			],
+			[
+				"l",
+				"length"
+			],
+			[
+				"pre",
+				"preset"
+			],
+			[
+				"at",
+				"attr"
+			],
+			[
+				"remo",
+				"removeClass"
+			],
+			[
+				"set",
+				"setTimeout"
+			],
+			[
+				"el",
+				"element"
+			],
+			[
+				"cate",
+				"category"
+			],
+			[
+				"s",
+				"substr"
+			],
+			[
+				"descri",
+				"description"
+			],
+			[
+				"al",
+				"alert"
+			],
+			[
+				"end",
+				"endif"
+			],
+			[
+				"sel",
+				"select"
+			],
+			[
+				"cat",
+				"Category"
+			],
+			[
+				"par",
+				"parent"
+			],
+			[
+				"prese",
+				"presets"
+			],
+			[
+				"r",
+				"result"
+			],
+			[
+				"co",
+				"contain"
+			],
+			[
+				"audi",
+				"audience"
+			],
+			[
+				"hig",
+				"highScore"
+			],
+			[
+				"pritn",
+				"print_r"
+			],
+			[
+				"json",
+				"json_decode"
+			],
+			[
+				"js",
+				"json_encode"
+			],
+			[
+				"reco",
+				"records"
+			],
+			[
+				"ve",
+				"vertical-align\tproperty"
+			],
+			[
+				"col",
+				"color\tproperty"
+			],
+			[
+				"pad",
+				"padding-left\tproperty"
+			],
+			[
+				"text-a",
+				"text-align\tproperty"
+			],
+			[
+				"print",
+				"print_r"
+			],
+			[
+				"ba",
+				"background-color\tproperty"
+			],
+			[
+				"ma",
+				"margin\tproperty"
+			],
+			[
+				"max",
+				"max-width\tproperty"
+			],
+			[
+				"text",
+				"text-transform\tproperty"
+			],
+			[
+				"_",
+				"_blank"
+			],
+			[
+				"border",
+				"border-bottom"
+			],
+			[
+				"bor",
+				"border-radius"
+			],
+			[
+				"c",
+				"class\tAttr"
+			],
+			[
+				"li",
+				"line-height"
+			],
+			[
+				"i",
+				"important"
+			],
+			[
+				"tex",
+				"text-transform\tproperty"
+			],
+			[
+				"pa",
+				"padding-bottom"
+			],
+			[
+				"paddin",
+				"padding"
+			],
+			[
+				"a",
+				"auto\tmargin"
+			],
+			[
+				"te",
+				"text-align\tproperty"
+			],
+			[
+				"session",
+				"session_start"
+			],
+			[
+				"not",
+				"not-available"
+			],
+			[
+				"u",
+				"url()\tbackground"
+			],
+			[
+				"user",
+				"user_id"
+			],
+			[
+				"ass",
+				"asset"
+			],
+			[
+				"Pay",
+				"Payment"
+			],
+			[
+				"langu",
+				"Language"
+			],
+			[
+				"mari",
+				"marital_id"
+			],
+			[
+				"fu",
+				"function"
+			],
+			[
+				"Ex",
+				"Exportable"
+			],
+			[
+				"E",
+				"Excel"
+			],
+			[
+				"client",
+				"client_id"
+			],
+			[
+				"sen",
+				"sender_id"
+			],
+			[
+				"sent",
+				"sents"
+			],
+			[
+				"ht",
+				"htmlentities"
+			],
+			[
+				"se",
+				"selected"
+			],
+			[
+				"plan",
+				"plan_id"
+			],
+			[
+				"inli",
+				"inline-block\tdisplay"
+			],
+			[
+				"Ap",
+				"ApiContext"
+			],
+			[
+				"mar",
+				"margin-bottom\tproperty"
+			],
+			[
+				"fon",
+				"font-family\tproperty"
+			],
+			[
+				"margin",
+				"margin-bottom\tproperty"
+			],
+			[
+				"fotn",
+				"font-family\tproperty"
+			],
+			[
+				"inl",
+				"inline-block\tdisplay"
+			],
+			[
+				"utf8_",
+				"utf8_encode"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "routes/web.php",
+			"settings":
+			{
+				"buffer_size": 1508,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					26,
+					1,
+					"paste",
+					null,
+					"AQAAAKYFAAAAAAAABAYAAAAAAAAAAAAA",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACmBQAAAAAAAKYFAAAAAAAAAAAAAADgiUA"
+				],
+				[
+					31,
+					1,
+					"insert",
+					{
+						"characters": "invitados"
+					},
+					"CgAAAL4FAAAAAAAAvwUAAAAAAAAAAAAAvwUAAAAAAAC/BQAAAAAAAAcAAABpbnZpdGFyvwUAAAAAAADABQAAAAAAAAAAAADABQAAAAAAAMEFAAAAAAAAAAAAAMEFAAAAAAAAwgUAAAAAAAAAAAAAwgUAAAAAAADDBQAAAAAAAAAAAADDBQAAAAAAAMQFAAAAAAAAAAAAAMQFAAAAAAAAxQUAAAAAAAAAAAAAxQUAAAAAAADGBQAAAAAAAAAAAADGBQAAAAAAAMcFAAAAAAAAAAAAAA",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAC+BQAAAAAAAMUFAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					36,
+					1,
+					"insert",
+					{
+						"characters": "invitados"
+					},
+					"CgAAAOAFAAAAAAAA4QUAAAAAAAAAAAAA4QUAAAAAAADhBQAAAAAAAAcAAABpbnZpdGFy4QUAAAAAAADiBQAAAAAAAAAAAADiBQAAAAAAAOMFAAAAAAAAAAAAAOMFAAAAAAAA5AUAAAAAAAAAAAAA5AUAAAAAAADlBQAAAAAAAAAAAADlBQAAAAAAAOYFAAAAAAAAAAAAAOYFAAAAAAAA5wUAAAAAAAAAAAAA5wUAAAAAAADoBQAAAAAAAAAAAADoBQAAAAAAAOkFAAAAAAAAAAAAAA",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADgBQAAAAAAAOcFAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					46,
+					1,
+					"paste",
+					null,
+					"AgAAAP4FAAAAAAAABwYAAAAAAAAAAAAABwYAAAAAAAAHBgAAAAAAAAcAAABpbnZpdGFy",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAD+BQAAAAAAAAUGAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					56,
+					1,
+					"insert",
+					{
+						"characters": "\n\n"
+					},
+					"AgAAAKYFAAAAAAAApwUAAAAAAAAAAAAApwUAAAAAAACoBQAAAAAAAAAAAAA",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACmBQAAAAAAAKYFAAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					58,
+					1,
+					"paste",
+					null,
+					"AQAAAKcFAAAAAAAA5gUAAAAAAAAAAAAA",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACnBQAAAAAAAKcFAAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					63,
+					1,
+					"insert",
+					{
+						"characters": "invitado"
+					},
+					"CQAAAMQFAAAAAAAAxQUAAAAAAAAAAAAAxQUAAAAAAADFBQAAAAAAAA0AAABhZG1pbmlzdHJhdG9yxQUAAAAAAADGBQAAAAAAAAAAAADGBQAAAAAAAMcFAAAAAAAAAAAAAMcFAAAAAAAAyAUAAAAAAAAAAAAAyAUAAAAAAADJBQAAAAAAAAAAAADJBQAAAAAAAMoFAAAAAAAAAAAAAMoFAAAAAAAAywUAAAAAAAAAAAAAywUAAAAAAADMBQAAAAAAAAAAAAA",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADEBQAAAAAAANEFAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					68,
+					1,
+					"insert",
+					{
+						"characters": "Invited"
+					},
+					"CAAAANAFAAAAAAAA0QUAAAAAAAAAAAAA0QUAAAAAAADRBQAAAAAAAAQAAABVc2Vy0QUAAAAAAADSBQAAAAAAAAAAAADSBQAAAAAAANMFAAAAAAAAAAAAANMFAAAAAAAA1AUAAAAAAAAAAAAA1AUAAAAAAADVBQAAAAAAAAAAAADVBQAAAAAAANYFAAAAAAAAAAAAANYFAAAAAAAA1wUAAAAAAAAAAAAA",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADUBQAAAAAAANAFAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					73,
+					2,
+					"left_delete",
+					null,
+					"AgAAAOUFAAAAAAAA5QUAAAAAAABkAAAAUm91dGU6OmdldCgnL2JhY2tvZmZpY2UvaW52aXRhZG9zJywgJ0JhY2tvZmZpY2VDb250cm9sbGVyQGludml0YWRvcycpLT5uYW1lKCdiYWNrb2ZmaWNlLmludml0YWRvcycpO+QFAAAAAAAA5AUAAAAAAAABAAAACg",
+					"BQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADlBQAAAAAAAEkGAAAAAAAA////////738"
+				]
+			]
+		},
+		{
+			"file": "app/Http/Controllers/HomeController.php",
+			"redo_stack":
+			[
+				[
+					18,
+					1,
+					"insert",
+					{
+						"characters": "access"
+					},
+					"BwAAAK8FAAAAAAAArwUAAAAAAAABAAAAc64FAAAAAAAArgUAAAAAAAABAAAAc60FAAAAAAAArQUAAAAAAAABAAAAZawFAAAAAAAArAUAAAAAAAABAAAAY6sFAAAAAAAAqwUAAAAAAAABAAAAY6sFAAAAAAAAtQUAAAAAAAAAAAAAqgUAAAAAAACqBQAAAAAAAAEAAABh",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACwBQAAAAAAALAFAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					3,
+					1,
+					"left_delete",
+					null,
+					"BAAAAKsEAAAAAAAArAQAAAAAAAAAAAAArAQAAAAAAACwBAAAAAAAAAAAAACwBAAAAAAAALQEAAAAAAAAAAAAALQEAAAAAAAAuAQAAAAAAAAAAAAA",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAD8BAAAAAAAACEFAAAAAAAAAAAAAAAA8L8"
+				]
+			],
+			"settings":
+			{
+				"buffer_size": 2278,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/login.blade.php",
+			"settings":
+			{
+				"buffer_size": 2598,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"SFTP",
+				"SFTP: Browse Remote…"
+			],
+			[
+				"S",
+				"SFTP: Browse Remote…"
+			],
+			[
+				"sftp",
+				"SFTP: Browse Remote…"
+			],
+			[
+				"Inst",
+				"Package Control: Install Package"
+			],
+			[
+				"Install",
+				"Package Control: Install Package"
+			],
+			[
+				"pack",
+				"Install Package Control"
+			],
+			[
+				"Packege",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control",
+				"Package Control: Add Channel"
+			],
+			[
+				"Pacl",
+				"Install Package Control"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 124.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/Users/ocanchica/Sites/yeyamemo/www",
+		"/Users/ocanchica/Sites/yeyamemo/www/app",
+		"/Users/ocanchica/Sites/yeyamemo/www/app/Http",
+		"/Users/ocanchica/Sites/yeyamemo/www/app/Http/Controllers",
+		"/Users/ocanchica/Sites/yeyamemo/www/public",
+		"/Users/ocanchica/Sites/yeyamemo/www/public/css",
+		"/Users/ocanchica/Sites/yeyamemo/www/public/js",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/invitado",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/partials",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/layouts",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/partials",
+		"/Users/ocanchica/Sites/yeyamemo/www/routes"
+	],
+	"file_history":
+	[
+		"/Users/ocanchica/Sites/yeyamemo/www/app/Http/Controllers/InvitedController.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/app/Invitation.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/rsvp.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/invitado/index.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/invitado/edit.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/invitado/create.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/invitado/form.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/app/Http/Controllers/BackofficeController.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/layouts/backoffice.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/index.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/partials/nav.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/event.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/partials/modals.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/js/custom/modal.js",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/hotels.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/js/app.js",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/sass/custom/_main.scss",
+		"/Users/ocanchica/Sites/yeyamemo/www/.env.prod",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/invitados.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/invitar.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/layouts/master.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/routes/web.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/webpack.mix.js",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/sass/main.scss",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/layouts/simple.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/landing.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/layouts/backend.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/sass/app.scss",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/js/custom/invitation.js",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/partials/header.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/app/Http/Controllers/HomeController.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/login.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/backoffice/partials/header.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/layouts/login.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/app/Invited.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/js/pages/tables_datatables.js",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/index.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/gallery.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/database/migrations/2022_09_12_231929_create_inviteds_table.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/database/migrations/2022_09_12_232002_create_invitations_table.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/.env",
+		"/Users/ocanchica/Sites/yeyamemo/www/public/css/custom.css",
+		"/Users/ocanchica/Sites/yeyamemo/www/public/css/theme/main.css",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/bio.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/story.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/sass/_variables.scss",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/ourDay.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/public/js/theme/main.js",
+		"/Users/ocanchica/Sites/yeyamemo/www/resources/views/partials/loading.blade.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/sftp-config.json",
+		"/Users/ocanchica/Sites/yeyamemo/www/server.php",
+		"/Users/ocanchica/Sites/yeyamemo/www/composer.json",
+		"/Users/ocanchica/Sites/yeyamemo/www/package.json",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main76.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main75.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main74.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/index2.html",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/include/error_log",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/include/send.php",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/include/data.php",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main72.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main71.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main70.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main69.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main68.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main67.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main66.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main65.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/iframe.html",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main58.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main64.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main54.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main53.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/index2.php",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main37.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/include/upload.php",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main-ucf.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/css/custom.css",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/js/main.js",
+		"/Users/ocanchica/Sites/templet/frontier/FRONTIER_Rebrand/channelrequest/sftp-config.json",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/layouts/user.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/routes/api.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/gallery/masonry.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Http/Controllers/Pages/HomeController.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Http/Controllers/MediaController.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/js/home/main.js",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/viewimage.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/js/crop/crop.js",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/scss/_alert.scss",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/scss/styles.scss",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Http/Controllers/Pages/ViewImageController.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/layouts/pages.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Models/Image.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/includes/footer.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/gallery.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/vendor/pagination/tailwind.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/lang/en/pagination.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/scss/_pagination.scss",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/scss/_masonry.scss",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/scss/_custom.scss",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/includes/filter.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/includes/filter-public.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/views.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Http/Controllers/Pages/User/GalleryController.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/js/filter.image.js",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/vendor/pagination/bootstrap-4.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/partials/tags.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/layouts/public.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/includes/head.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Providers/AppServiceProvider.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/vendor/pagination/tailwind-backup.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/css/landing/style.css",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/landing.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/layouts/landing.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Http/Controllers/Pages/UploadController.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/gallery/masonry_public.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/user/gallery.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/js/user/main.js",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/preview.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/user/gallery.backup.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/gallery/thumbnails_public.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/gallery/thumbnails.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/assets/scss/_thumbnails.scss",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/admin/dashboard.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Http/Controllers/Admin/DashboardController.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/gallery/_gallery.backup.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/resources/views/pages/masonry.blade.php",
+		"/Users/ocanchica/Sites/templet/mediamanager/www/Application/app/Providers/RouteServiceProvider.php"
+	],
+	"find":
+	{
+		"height": 28.0
+	},
+	"find_in_files":
+	{
+		"height": 101.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"administrator",
+			"fa-user-friends",
+			"invited_third",
+			"invited_3",
+			"<i class=\"fa fa-pencil\"></i>",
+			"modal-normal",
+			"this",
+			"lock-password",
+			"#f1c1be",
+			"alt-danger",
+			"invited_second",
+			"invited_first",
+			"webcammer",
+			"style=\"width: 100%;\" ",
+			"form-control",
+			"example-select2",
+			"// Add your own styles or override existing ones\n//\n// This file is included last, so you have access\n// to all Bootstrap and Codebase functions/mixins/styles etc\n// --------------------------------------------------\n\n// If you have many custom styles, you can create and import additional files\n// For example you can create _component1.scss and include it as follows:\n// @import 'component1';\n\n.img-status {\n    position: relative;\n    display: inline-block;\n\n    &-indicator {\n        position: absolute;\n        bottom: 0;\n        right: 0;\n        width: 12px;\n        height: 12px;\n        border: 2px solid $white;\n        border-radius: 5px;\n        z-index: 1;\n    }\n}\n\n.chat-list {\n    margin: 0;\n    padding: 0;\n    list-style: none;\n\n    &-item {\n        display: flex;\n        align-items: center;\n        padding: 10px 5px;\n        border-bottom: 1px solid rgba(0, 0, 0, .05);\n\n        &:hover {\n            background-color: rgba(0, 0, 0, .025);\n        }\n\n        &:last-child {\n            border-bottom: none;\n        }\n    }\n}",
+			"main-banner",
+			".hs-section-title",
+			".hs-section-title h1",
+			"View on Map",
+			"home-section",
+			"hs-image-block",
+			"a6a795",
+			"ff8578",
+			"images/",
+			"img/",
+			"media/favicons",
+			"--hide-modules"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "routes/web.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1508,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								751,
+								751
+							]
+						],
+						"settings":
+						{
+							"incomplete_sync": null,
+							"remote_loading": false,
+							"synced": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "app/Http/Controllers/HomeController.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2278,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1250,
+								1380
+							]
+						],
+						"settings":
+						{
+							"incomplete_sync": null,
+							"remote_loading": false,
+							"synced": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "resources/views/login.blade.php",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2598,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1285,
+								1701
+							]
+						],
+						"settings":
+						{
+							"incomplete_sync": null,
+							"remote_loading": false,
+							"synced": false,
+							"syntax": "Packages/Laravel Blade Highlighter/Syntaxes/HTML (Blade).sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 132.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 28.0
+	},
+	"input":
+	{
+		"height": 39.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.SFTP":
+	{
+		"height": 347.0
+	},
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"output.sftp":
+	{
+		"height": 261.0
+	},
+	"pinned_build_system": "",
+	"project": "yeyamemo.sublime-project",
+	"replace":
+	{
+		"height": 52.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 305.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 592.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 315.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

@@ -1,0 +1,144 @@
+//
+// Custom Main
+//
+// Add your own styles or override existing ones
+//
+// This file is included last, so you have access
+// to all Bootstrap and Codebase functions/mixins/styles etc
+// --------------------------------------------------
+
+// If you have many custom styles, you can create and import additional files
+// For example you can create _component1.scss and include it as follows:
+// @import 'component1';
+
+.img-status {
+    position: relative;
+    display: inline-block;
+
+    &-indicator {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 12px;
+        height: 12px;
+        border: 2px solid $white;
+        border-radius: 5px;
+        z-index: 1;
+    }
+}
+
+.chat-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    &-item {
+        display: flex;
+        align-items: center;
+        padding: 10px 5px;
+        border-bottom: 1px solid rgba(0, 0, 0, .05);
+
+        &:hover {
+            background-color: rgba(0, 0, 0, .025);
+        }
+
+        &:last-child {
+            border-bottom: none;
+        }
+    }
+}
+.highlight {
+    font-family: 'Courgette', Helvetica, sans-serif;
+}
+
+.main-banner {
+    background-position: center center !important;
+}
+
+@media (min-width: 770px) {
+    .main-banner {
+        background-image: url('/img/main-banner_md.jpg') !important;
+    }
+}
+
+@media (min-width: 991px) {
+    .main-banner {
+        background-image: url('/img/main-banner_lg.jpg') !important;
+    }
+}
+
+.info-event {
+    text-align: center;
+    margin-top: 25px;
+
+    img {
+        max-width: 70px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        max-width: 65%;
+        margin: auto;
+    }
+}
+
+.gallery-item {
+    text-align: center;
+
+    img {
+        max-height: 196px;
+    }
+}
+
+.bg-login {
+    background: url('/galeria/photo9.jpg') no-repeat;
+    background-size: cover;
+    background-position-x: 70%;
+    background-position-y: center;
+
+    @media (min-width: 991px) {
+        background-position-x: center;
+    }
+}
+
+$main-color:#e5ccd0;
+$second-color:#a6a795;
+
+
+.confirmed-list {
+    max-width: 100%;
+    margin: auto;
+
+    @media (min-width: 991px) {
+        max-width: 80%;
+    }
+
+    .confirmed-item {
+        display: inline-block;
+        padding: 0;
+
+        @media (min-width: 991px) {
+            padding: 0 10px;
+        }
+
+        &.item-name {
+            width: 59%;
+            @media (min-width: 991px) {
+                width: 80%;
+            }
+        }
+        &.item-buttom {
+            width: auto;
+            @media (min-width: 991px) {
+                width: 19%;
+            }
+        }
+    }
+
+    .btn-confirmed {
+        background-color: $main-color;
+        color: #ffffff;
+    }
+
+
+}
